@@ -1,0 +1,6 @@
+google
+google-genai
+weasyprint
+playwright
+pyTelegramBotAPI
+python-dotenv

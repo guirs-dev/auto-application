@@ -1,0 +1,5 @@
+/src/.env
+.env
+.venv
+/db
+/src/__pycache__
