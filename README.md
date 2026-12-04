@@ -4,7 +4,7 @@ Automated job-hunting pipeline that scrapes tech job postings, evaluates role co
 
 ## How It Works
 
-1. **Scraping:** Collects junior and internship job listings from LinkedIn and tech subreddits (`r/brdev`, `r/empregos`, `r/RemoteJobs`) using Playwright.
+1. **Scraping:** Collects junior and internship job listings from Github and tech subreddits (`r/brdev`, `r/empregos`, `r/RemoteJobs`) using Playwright.
 2. **AI Scoring:** Analyzes each job description against my technical profile using the Google Gemini API (`google-genai`) and assigns a compatibility score.
 3. **Persistence:** Stores processed listings in SQLite to prevent duplicate alerts.
 4. **Notifications:** Sends matching opportunities directly to Telegram with a summary and application link.
